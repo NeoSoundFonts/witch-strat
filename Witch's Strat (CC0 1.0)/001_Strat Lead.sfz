@@ -1,0 +1,480 @@
+// Sfz exported from a sf2 file with Polyphone
+// Name      : Witch's Strat
+// Author    : Witch's Cadence
+// Copyright : 
+// Date      : 2025/12/02
+// Comment   : 
+
+<group>
+lokey=0 hikey=127
+amp_veltrack=100
+ampeg_attack=0.001
+cutoff=4978
+fil_type=lpf_2p
+fil_veltrack=2400
+loop_mode=no_loop
+loop_start=0
+
+<region> sample=samples\ReleaseMute.wav
+lovel=0 hivel=127
+ampeg_decay=10.6418
+ampeg_release=12.7654
+ampeg_sustain=0.001
+cutoff=750
+key=0
+loop_end=0
+loop_mode=loop_sustain
+pitch_keycenter=17
+pitch_keytrack=0
+transpose=0
+volume=0
+
+<region> sample=samples\ReleaseMute-1.wav
+lokey=38 hikey=83
+lovel=0 hivel=127
+ampeg_decay=10.6418
+ampeg_release=12.7654
+ampeg_sustain=0.001
+cutoff=750
+loop_end=0
+loop_mode=loop_sustain
+pitch_keycenter=17
+pitch_keytrack=0
+transpose=0
+volume=1
+
+<region> sample=samples\all mutes amples-00.wav
+lokey=38 hikey=40
+lovel=0 hivel=79
+loop_end=296338
+loop_mode=no_loop
+pitch_keycenter=38
+tune=30
+volume=3
+
+<region> sample=samples\witch's strat SF sa.wav
+lovel=111 hivel=127
+key=38
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=38
+tune=27
+volume=0
+
+<region> sample=samples\witch's strat SF sa.wav
+lokey=38 hikey=40
+lovel=80 hivel=110
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=38
+tune=27
+volume=3
+
+<region> sample=samples\witch's strat SF-17.wav
+lovel=111 hivel=127
+key=39
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=39
+volume=3
+
+<region> sample=samples\witch's strat SF-18.wav
+lovel=111 hivel=127
+key=40
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=40
+volume=3
+
+<region> sample=samples\all mutes amples--1.wav
+lokey=41 hikey=43
+lovel=0 hivel=79
+loop_end=295583
+loop_mode=no_loop
+pitch_keycenter=41
+tune=15
+volume=3
+
+<region> sample=samples\witch's strat SF-19.wav
+lokey=41 hikey=43
+lovel=111 hivel=127
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=41
+tune=-20
+volume=3
+
+<region> sample=samples\witch's strat SF -1.wav
+lokey=41 hikey=43
+lovel=80 hivel=110
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=41
+tune=-5
+volume=3
+
+<region> sample=samples\all mutes amples--2.wav
+lokey=44 hikey=46
+lovel=0 hivel=79
+loop_end=294515
+loop_mode=no_loop
+pitch_keycenter=44
+tune=29
+volume=3
+
+<region> sample=samples\witch's strat SF-20.wav
+lokey=44 hikey=46
+lovel=111 hivel=127
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=44
+volume=3
+
+<region> sample=samples\witch's strat SF -2.wav
+lokey=44 hikey=46
+lovel=80 hivel=110
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=44
+tune=22
+volume=3
+
+<region> sample=samples\all mutes amples--3.wav
+lokey=47 hikey=49
+lovel=0 hivel=79
+loop_end=291522
+loop_mode=no_loop
+pitch_keycenter=47
+tune=21
+volume=3
+
+<region> sample=samples\witch's strat SF-21.wav
+lokey=47 hikey=49
+lovel=111 hivel=127
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=47
+volume=3
+
+<region> sample=samples\witch's strat SF -3.wav
+lokey=47 hikey=49
+lovel=80 hivel=110
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=47
+tune=10
+volume=3
+
+<region> sample=samples\all mutes amples--4.wav
+lokey=50 hikey=52
+lovel=0 hivel=79
+loop_end=296338
+loop_mode=no_loop
+pitch_keycenter=50
+tune=25
+volume=3
+
+<region> sample=samples\witch's strat SF-22.wav
+lokey=50 hikey=52
+lovel=111 hivel=127
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=50
+volume=3
+
+<region> sample=samples\witch's strat SF -4.wav
+lokey=50 hikey=52
+lovel=80 hivel=110
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=50
+volume=3
+
+<region> sample=samples\all mutes amples--5.wav
+lokey=53 hikey=55
+lovel=0 hivel=79
+loop_end=292507
+loop_mode=no_loop
+pitch_keycenter=53
+tune=35
+volume=3
+
+<region> sample=samples\witch's strat SF-23.wav
+lokey=53 hikey=55
+lovel=111 hivel=127
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=53
+volume=3
+
+<region> sample=samples\witch's strat SF -5.wav
+lokey=53 hikey=55
+lovel=80 hivel=110
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=53
+volume=3
+
+<region> sample=samples\all mutes amples--6.wav
+lokey=56 hikey=59
+lovel=0 hivel=79
+loop_end=293995
+loop_mode=no_loop
+pitch_keycenter=56
+tune=30
+volume=3
+
+<region> sample=samples\witch's strat SF-24.wav
+lokey=56 hikey=58
+lovel=111 hivel=127
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=56
+tune=-9
+volume=3
+
+<region> sample=samples\witch's strat SF -6.wav
+lokey=56 hikey=58
+lovel=80 hivel=110
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=56
+volume=3
+
+<region> sample=samples\witch's strat SF-25.wav
+lokey=59 hikey=61
+lovel=111 hivel=127
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=59
+volume=3
+
+<region> sample=samples\witch's strat SF -7.wav
+lokey=59 hikey=61
+lovel=80 hivel=110
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=59
+volume=3
+
+<region> sample=samples\all mutes amples--7.wav
+lokey=60 hikey=62
+lovel=0 hivel=79
+loop_end=295077
+loop_mode=no_loop
+pitch_keycenter=60
+tune=32
+volume=3
+
+<region> sample=samples\witch's strat SF-26.wav
+lokey=62 hikey=64
+lovel=111 hivel=127
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=62
+volume=3
+
+<region> sample=samples\witch's strat SF -8.wav
+lokey=62 hikey=64
+lovel=80 hivel=110
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=62
+volume=3
+
+<region> sample=samples\all mutes amples--8.wav
+lokey=63 hikey=65
+lovel=0 hivel=79
+loop_end=294355
+loop_mode=no_loop
+pitch_keycenter=63
+tune=23
+volume=3
+
+<region> sample=samples\witch's strat SF-27.wav
+lokey=65 hikey=67
+lovel=111 hivel=127
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=65
+tune=-7
+volume=3
+
+<region> sample=samples\witch's strat SF -9.wav
+lokey=65 hikey=67
+lovel=80 hivel=110
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=65
+tune=7
+volume=3
+
+<region> sample=samples\all mutes amples-01.wav
+lokey=66 hikey=68
+lovel=0 hivel=79
+loop_end=296338
+loop_mode=no_loop
+pitch_keycenter=66
+tune=35
+volume=3
+
+<region> sample=samples\witch's strat SF-29.wav
+lokey=68 hikey=70
+lovel=111 hivel=127
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=68
+volume=3
+
+<region> sample=samples\witch's strat SF-10.wav
+lokey=68 hikey=70
+lovel=80 hivel=110
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=68
+volume=3
+
+<region> sample=samples\all mutes amples--9.wav
+lokey=69 hikey=71
+lovel=0 hivel=79
+loop_end=57625
+loop_mode=no_loop
+pitch_keycenter=69
+volume=3
+
+<region> sample=samples\witch's strat SF-30.wav
+lokey=71 hikey=73
+lovel=111 hivel=127
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=71
+volume=3
+
+<region> sample=samples\witch's strat SF-11.wav
+lokey=71 hikey=73
+lovel=80 hivel=110
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=71
+volume=3
+
+<region> sample=samples\all mutes amples-10.wav
+lokey=72 hikey=74
+lovel=0 hivel=79
+loop_end=296338
+loop_mode=no_loop
+pitch_keycenter=72
+tune=-26
+volume=3
+
+<region> sample=samples\witch's strat SF-31.wav
+lokey=74 hikey=76
+lovel=111 hivel=127
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=74
+tune=-18
+volume=3
+
+<region> sample=samples\witch's strat SF-12.wav
+lokey=74 hikey=76
+lovel=80 hivel=110
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=74
+tune=-18
+volume=3
+
+<region> sample=samples\all mutes amples-11.wav
+lokey=75 hikey=77
+lovel=0 hivel=79
+loop_end=296338
+loop_mode=no_loop
+pitch_keycenter=74
+tune=-10
+volume=3
+
+<region> sample=samples\witch's strat SF-32.wav
+lokey=77 hikey=79
+lovel=111 hivel=127
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=77
+tune=-10
+volume=3
+
+<region> sample=samples\witch's strat SF-13.wav
+lokey=77 hikey=79
+lovel=80 hivel=110
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=77
+tune=-10
+volume=3
+
+<region> sample=samples\all mutes amples-12.wav
+lokey=78 hikey=80
+lovel=0 hivel=79
+loop_end=296338
+loop_mode=no_loop
+pitch_keycenter=79
+tune=22
+volume=3
+
+<region> sample=samples\witch's strat SF-33.wav
+lokey=80 hikey=82
+lovel=111 hivel=127
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=81
+volume=3
+
+<region> sample=samples\witch's strat SF-14.wav
+lokey=80 hikey=82
+lovel=80 hivel=110
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=80
+volume=3
+
+<region> sample=samples\all mutes amples-13.wav
+lovel=0 hivel=79
+key=81
+loop_end=296338
+loop_mode=no_loop
+pitch_keycenter=81
+tune=30
+volume=3
+
+<region> sample=samples\all mutes amples-14.wav
+lovel=0 hivel=79
+key=82
+loop_end=296338
+loop_mode=no_loop
+pitch_keycenter=83
+tune=99
+volume=3
+
+<region> sample=samples\all mutes amples-15.wav
+lovel=0 hivel=79
+key=83
+loop_end=296338
+loop_mode=no_loop
+pitch_keycenter=83
+volume=3
+
+<region> sample=samples\witch's strat SF-34.wav
+lovel=111 hivel=127
+key=83
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=83
+volume=3
+
+<region> sample=samples\witch's strat SF-15.wav
+lovel=80 hivel=110
+key=83
+loop_end=535970
+loop_mode=no_loop
+pitch_keycenter=83
+volume=3
